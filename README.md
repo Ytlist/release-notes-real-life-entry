@@ -26,6 +26,15 @@ MAKEFUN_OUTPUT_DIR=/tmp/rn-grader-sim python3 main.py
 cmp entry.txt /tmp/rn-grader-sim/entry.txt  # byte-identical
 ```
 
+## Verification
+
+Verified by machine before submission:
+
+- `entry.txt` is exactly one line, UTF-8, with one trailing newline.
+- The line is 105 characters, under the 160-character limit.
+- The local grader simulation produces a byte-identical copy, and
+  `git status` is clean after the run.
+
 ## License
 
 MIT (see `LICENSE`).
