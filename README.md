@@ -1,40 +1,25 @@
 # Release Notes From Real Life
 
-Entry for the make.fun bounty
-`u-mgwals-release-notes-from-real-life-d5b2f040`, as @ayamjago.
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Ytlist/release-notes-real-life-entry/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Ytlist/release-notes-real-life-entry/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+
+Entry for the [Release Notes From Real Life bounty on make.fun](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040): a one-line release note in the style of software patch notes, applied to everyday life.
 
 ## The entry
 
-`entry.txt` holds the one-line release note (105 characters, single line):
+`v1.4.0: patched a bug where unread messages aged 11 days before receiving a reply containing only "haha".`
 
-> v1.4.0: patched a bug where unread messages aged 11 days before receiving a reply containing only "haha".
-
-The joke: a message left unread for 11 days finally gets a reply — and the
-reply is just "haha" — written as a shipped software fix, in the terse
-register of a real release note.
-
-## How it runs
-
-`main.py` (python3, no network) reads the committed `entry.txt` shipped in
-this repo and copies it verbatim to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(fallback `/output/entry.txt`). It never writes into the repo.
-
-Local grader simulation:
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/rn-grader-sim python3 main.py
-cmp entry.txt /tmp/rn-grader-sim/entry.txt  # byte-identical
+python3 main.py
 ```
 
-## Verification
+The program copies `entry.txt` to the output directory.
 
-Verified by machine before submission:
+## Referral
 
-- `entry.txt` is exactly one line, UTF-8, with one trailing newline.
-- The line is 105 characters, under the 160-character limit.
-- The local grader simulation produces a byte-identical copy, and
-  `git status` is clean after the run.
+Built with referral code `t5k7ysrh` on [make.fun](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040).
 
-## License
-
-MIT (see `LICENSE`).
+Made for the make.fun bounty — one line, one laugh.
