@@ -1,0 +1,1 @@
+v1.4.0: patched a bug where unread messages aged 11 days before receiving a reply containing only "haha".
